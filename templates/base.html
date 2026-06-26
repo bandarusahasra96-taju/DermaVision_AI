@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>DermaVision AI</title>
+
+<link rel="stylesheet" href="{{url_for('static',
+filename='css/style.css')}}">
+
+</head>
+
+
+<body>
+
+
+<div class="navbar">
+
+<div class="logo">
+🩺 DermaVision AI
+</div>
+
+
+<div>
+
+<a href="/dashboard">Dashboard</a>
+
+<a href="/profile">Profile</a>
+
+<a href="/logout">Logout</a>
+
+</div>
+
+
+</div>
+
+
+
+{% block content %}
+
+{% endblock %}
+
+
+</body>
+
+</html>
