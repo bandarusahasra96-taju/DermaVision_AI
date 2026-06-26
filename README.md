@@ -161,6 +161,7 @@ DermaVision_AI/
 ## ⚙️ Installation
 
 Clone or download the project.
+git clone https://github.com/bandarusahasra96-taju/DermaVision_AI.git
 
 Install required packages:
 
